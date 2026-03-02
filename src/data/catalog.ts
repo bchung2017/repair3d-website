@@ -1,4 +1,4 @@
-import { CategorySection, SidebarLink } from "../types/catalog";
+import type { CategorySection, SidebarLink } from "../types/catalog";
 
 export const sidebarLinks: SidebarLink[] = [
   { label: "3D Printer Parts" },

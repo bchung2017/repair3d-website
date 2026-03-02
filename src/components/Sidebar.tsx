@@ -1,4 +1,4 @@
-import { SidebarLink } from "../types/catalog";
+import type { SidebarLink } from "../types/catalog";
 
 interface SidebarProps {
   links: SidebarLink[];

@@ -1,4 +1,4 @@
-import { CategorySection } from "../types/catalog";
+import type { CategorySection } from "../types/catalog";
 
 interface CategoryGridProps {
   section: CategorySection;
